@@ -33,5 +33,40 @@
     "location": "Old Town Market",
     "rating": 3,
     "description": "Busy and a bit noisy, but perfect for people-watching with something tasty from the market."
+  },
+  {
+    "id": 6,
+    "name": "Sunset Lookout",
+    "location": "Seafront Promenade",
+    "rating": 5,
+    "description": "A simple wooden bench right above the water. Come in the evening: the sun sets straight into the sea in front of you and paints the whole sky orange."
+  },
+  {
+    "id": 7,
+    "name": "Lakeside Rest",
+    "location": "Hula Valley Park",
+    "rating": 4,
+    "description": "A weathered bench on the grass at the edge of a calm lake. Trees all around, clouds reflected in the water, and almost no noise. Great for a quiet break."
+  },
+  {
+    "id": 8,
+    "name": "Old Oak Corner",
+    "location": "City Garden, North Gate",
+    "rating": 3,
+    "description": "A park bench in the shade of a huge old oak, next to a flowering path. Cool even on hot days, with blooming bushes all around."
+  },
+  {
+    "id": 9,
+    "name": "Cliff Edge View",
+    "location": "Coastal Path, Km 4",
+    "rating": 5,
+    "description": "A bench on the very edge of a green cliff, looking over a wide bay with waves breaking below. Windy, so bring a jacket, but the view is worth it."
+  },
+  {
+    "id": 10,
+    "name": "Shady Lakeshore",
+    "location": "Mountain Lake Picnic Area",
+    "rating": 2,
+    "description": "A wooden bench and picnic table under a big tree by a mountain lake. Shady, peaceful, and a perfect spot for lunch with a view of the hills."
   }
 ]
