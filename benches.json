@@ -1,0 +1,37 @@
+[
+  {
+    "id": 1,
+    "name": "Harbor View",
+    "location": "Old Port",
+    "rating": 5,
+    "description": "Watch the fishing boats come in. Best in the early morning, when it's quiet and the light is soft."
+  },
+  {
+    "id": 2,
+    "name": "Library Steps",
+    "location": "Campus Main Square",
+    "rating": 4,
+    "description": "A sunny spot between classes, with enough room for a laptop and a coffee."
+  },
+  {
+    "id": 3,
+    "name": "Eucalyptus Shade",
+    "location": "Riverside Park",
+    "rating": 4,
+    "description": "Tall trees keep this bench cool all afternoon. You can hear the water from here."
+  },
+  {
+    "id": 4,
+    "name": "Hilltop Pause",
+    "location": "North Hill Trail",
+    "rating": 5,
+    "description": "Halfway up the trail, right when you need a break. On a clear day you can see the whole city."
+  },
+  {
+    "id": 5,
+    "name": "Market Corner",
+    "location": "Old Town Market",
+    "rating": 3,
+    "description": "Busy and a bit noisy, but perfect for people-watching with something tasty from the market."
+  }
+]
